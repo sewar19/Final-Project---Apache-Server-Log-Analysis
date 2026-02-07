@@ -1,0 +1,17 @@
+Apache Log Analysis Report
+------------------------------
+Top 5 IP addresses by number of requests:
+  192.168.80.1: 9 times
+  192.168.80.130: 5 times
+  172.16.0.5: 3 times
+  10.0.0.15: 3 times
+  203.0.113.50: 3 times
+HTTP Status Codes count:
+  200: 15
+  404: 8
+  503: 7
+  500: 5
+  403: 5
+  401: 1
+Most requested resource: /login.php (7 times)
+Peak hour: 18:00 with 16 requests
